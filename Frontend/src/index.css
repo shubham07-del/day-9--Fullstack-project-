@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root{
+    background-color: black;
+}
+.overlay{
+    background-color: #ffffff11;
+    backdrop-filter: blur(10px);
+}
+
+.input::placeholder{
+    color: white;
+}
